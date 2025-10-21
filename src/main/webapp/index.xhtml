@@ -1,0 +1,31 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+    <h:head>
+        <title>Introducción a JSF</title>
+        <link href="./css/styles.css" rel="stylesheet" type="text/css" />
+    </h:head>
+    <h:body>
+        <div align="center">
+            <h1 class="title">MI BANCO</h1>
+            <br />
+            <fieldset>
+                <legend>Busqueda de Clientes</legend>
+                <h:form>
+                    Cliente ID: 
+                    <h:inputText value="#{bancoBean.clienteId}" />
+                    <p></p>
+                    Clave: 
+                    <h:inputSecret value="#{bancoBean.clave}" />
+                    <p></p>
+                    <h:commandButton value="Mostrar Balance Actual"
+                                     action="#{bancoBean.showBalance}" />
+                </h:form>
+            </fieldset>
+            <p></p>
+        </div>
+    </h:body>
+
+</html>

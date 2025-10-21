@@ -1,0 +1,22 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://xmlns.jcp.org/jsf/html">
+<h:head>
+	<title>Balance Negativo</title>
+	<link href="./css/styles.css" rel="stylesheet" type="text/css" />
+</h:head>
+<h:body>
+	<div align="center">
+		<h1 class="title">Balance Negativo</h1>
+		<br /> <img src="./images/club.gif" align="left" />
+		<h2>Sr, #{bancoBean.cliente.nombres}, debido a su estado de
+			cuenta negativo</h2>
+		<h2>Debera pagar S/. #{bancoBean.cliente.balanceFormato} en el lapso
+			de 2 meses a partir de la fecha. Con mucho afecto tu Banco favorito</h2>
+		<p>
+			<a href="index.xhtml">Salir</a>.
+		</p>
+	</div>
+</h:body>
+</html>
